@@ -66,6 +66,8 @@
   <main id="main-content" class="main">
     <div class="page page-repositories cds--css-grid cds--css-grid--full-width">
       <div class="repo-page__r1 cds--css-grid-column cds--col-span-100">
+        <cds-table-skeleton></cds-table-skeleton>
+        <template id="template--table">
         <cds-table expandable>
           <cds-table-header-title slot="title">Carbon Repositories</cds-table-header-title>
           <cds-table-header-description slot="description">A collection of public Carbon
@@ -82,6 +84,17 @@
           </cds-table-head>
           <cds-table-body>Table body goes here</cds-table-body>
         </cds-table>
+          <cds-pagination
+            backward-text="Previous page"
+            forward-text="Next page"
+            itemsPerPageText="Items per page">
+            <cds-select-item value="10">10</cds-select-item>
+            <cds-select-item value="20">20</cds-select-item>
+            <cds-select-item value="30">30</cds-select-item>
+            <cds-select-item value="40">40</cds-select-item>
+            <cds-select-item value="50">50</cds-select-item>
+          </cds-pagination>
+        </template>
       </div>
     </div>
   </main>
